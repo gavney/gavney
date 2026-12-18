@@ -24,4 +24,4 @@ Software Engineer · Python Backend & Automation · Rostov-on-Don
 `Python` · `FastAPI` · `asyncio` · `WebSockets` · `SQLAlchemy` · `Pydantic` · `PostgreSQL` · `SQLite (WAL)` · `Docker` · `Nginx / Caddy` · `Linux` · `TypeScript` · `React` · `Three.js` · `C#` · `Kotlin` · `pytest` · `Playwright`
 
 ---
-📫 **Contacts:** [Telegram @etogavrusha](https://t.me/etogavrusha) · [Kwork](https://kwork.ru/user/etogavrusha) · `lebedev.andrey0101@gmail.com`
+📫 **Contacts:** [Kwork](https://kwork.ru/user/etogavrusha) · `lebedev.andrey0101@gmail.com`
